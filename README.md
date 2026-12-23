@@ -134,9 +134,9 @@ However...
     a) `sudo dkms build -m dahdi -v 2.11.1.0.20170917 -k 6.1.0-59-686-pae --force`  
     b) `sudo dkms install -m dahdi -v 2.11.1.0.20170917 -k 6.1.0-59-686-pae --force`
     
-    > [!IMPORTANT]
-    > Of course, You have to change package and kernel versions in those
-    > commands according to what You actually have in your system!
+> [!IMPORTANT]
+> Of course, You have to change package and kernel versions in those
+> commands according to what You actually have in your system!
     
     This should work. Don't worry if it takes some time to compile the
     whole DAHDI package - that's normal. If everything has finished
@@ -164,9 +164,9 @@ However...
    
     f) `sudo dkms install dahdi/2.11.1.0.20170917 --force`
     
-    > [!IMPORTANT]
-    > This method is a bit dirty.
-    > You should use it **ONLY** if step 11 fails.
+> [!IMPORTANT]
+> This method is a bit dirty.
+> You should use it **ONLY** if step 11 fails.
 
 13. At this point You should have official DAHDI compiled and installed
     and `opvxa24xx` driver available too (and prepared to recompile on
