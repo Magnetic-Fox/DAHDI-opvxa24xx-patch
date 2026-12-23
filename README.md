@@ -165,7 +165,7 @@ However...
     f) `sudo dkms install dahdi/2.11.1.0.20170917 --force`
     
 > [!IMPORTANT]
-> This method is a bit dirty.
+> This method is a bit dirty.  
 > You should use it **ONLY** if step 11 fails.
 
 13. At this point You should have official DAHDI compiled and installed
