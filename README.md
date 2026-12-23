@@ -120,8 +120,10 @@ However...
     
     You should see something like this:
     
-    ```dahdi/2.11.1.0.20170917, 6.1.0-58-686-pae, i686: installed
-	dahdi/2.11.1.0.20170917, 6.1.0-59-686-pae, i686: installed```
+    ```
+    dahdi/2.11.1.0.20170917, 6.1.0-58-686-pae, i686: installed
+	dahdi/2.11.1.0.20170917, 6.1.0-59-686-pae, i686: installed
+	```
 	
 	As You can see above, I have my DAHDI compiled and installed for
 	two kernel versions. You may see only one - that's perfectly OK.
