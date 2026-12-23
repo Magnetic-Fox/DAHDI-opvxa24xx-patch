@@ -190,7 +190,7 @@ which, just like me before, got stuck while deciding to buy
 A1610/A2410 cards and got to know that, from various reasons, the
 drivers for them are not available in the official packages.
 
-However, **You're using codes provided here at Your own risk!**
+However, **You're using codes provided here at Your own risk!**  
 I don't take responsibility for anything.
 
 ## Copyrights and thanks
