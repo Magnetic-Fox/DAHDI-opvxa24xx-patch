@@ -1,0 +1,28 @@
+--- /home/magnetic-fox/opvxa24xx/base.c	2026-09-10 03:33:58.000000000 +0200
++++ base.c	2026-12-23 17:27:36.308939656 +0100
+@@ -66,6 +66,8 @@
+ int debug;
+ int spi_cmd=0x223;
+ 
++int dialdebounce = 8 * (4 * 8); // Patched by Magnetic-Fox (add "dialdebounce" parameter)
++
+ int reversepolarity = 0;
+ int alawoverride = 0;
+ int fxotxgain = 0;
+@@ -940,7 +942,7 @@
+ 	hook = (res & 1);
+ 	if (hook != wc_dev->mod[card].fxs.lastrxhook) {
+ 		/* Reset the debounce (must be multiple of 4ms) */
+-		wc_dev->mod[card].fxs.debounce = 8 * (4 * 8);
++		wc_dev->mod[card].fxs.debounce = dialdebounce; // Patched by Magnetic-Fox (add "dialdebounce" parameter)
+ #if 0
+ 		printk(KERN_DEBUG "Resetting debounce card %d hook %d, %d\n", card, hook, wc_dev->mod[card].fxs.debounce);
+ #endif
+@@ -2666,6 +2668,7 @@
+ module_param(battalarm, uint, 0600);
+ module_param(battthresh, uint, 0600);
+ module_param(ringdebounce, int, 0600);
++module_param(dialdebounce, int, 0600); // Patched by Magnetic-Fox (add "dialdebounce" parameter)
+ module_param(fwringdetect, int, 0600);
+ module_param(alawoverride, int, 0600);
+ module_param(fastpickup, int, 0600);
