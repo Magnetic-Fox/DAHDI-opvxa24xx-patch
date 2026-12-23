@@ -134,13 +134,13 @@ However...
     a) `sudo dkms build -m dahdi -v 2.11.1.0.20170917 -k 6.1.0-59-686-pae --force`  
     b) `sudo dkms install -m dahdi -v 2.11.1.0.20170917 -k 6.1.0-59-686-pae --force`
     
-> [!IMPORTANT]
-> Of course, You have to change package and kernel versions in those
-> commands according to what You actually have in your system!
-    
     This should work. Don't worry if it takes some time to compile the
     whole DAHDI package - that's normal. If everything has finished
     without errors, go to the step 13. If not, see next step (12).
+    
+> [!IMPORTANT]
+> Of course, You have to change package and kernel versions in those
+> commands according to what You actually have in your system!
    
 12. (only if step 11 fails) If You encounter any problems during
     previous step, You may try another method: remove, add, build and
